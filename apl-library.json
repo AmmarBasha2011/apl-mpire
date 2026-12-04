@@ -1,0 +1,20 @@
+{
+  "name": "mpire",
+  "package": "mpire",
+  "version": "1.0.0",
+  "title": "مكتبة mpire — مكتبة mpire للغة APL للغة APL",
+  "description": "مكتبة mpire للغة APL. كلمات عربية للغة APL تلف حزمة mpire.",
+  "entry": "mpire_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mpire"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mpire"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mpire"
+}
