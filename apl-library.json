@@ -3,7 +3,7 @@
  "package": "mpire",
  "version": "1.0.0",
  "title": "مكتبة mpire للغة APL",
- "description": "مكتبة mpire للغة APL. كلمات عربية للغة APL تلف حزمة mpire.",
+ "description": "تعدّد العمليات بسهولة وسرعة بأسماء عربية: إيقاف العمال ونقل الاستثناءات.",
  "entry": "mpire_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
